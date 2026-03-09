@@ -1,2 +1,2 @@
 # Automating-Employee-Data
-Naan Mudhalvan
+This project, *Automating Employee Data*, is designed to simplify and improve the management of employee information within an organization using the ServiceNow platform. In many companies, employee records are still handled manually through spreadsheets or paper-based systems, which can lead to errors, delays, and difficulty in accessing information. This system automates the process of collecting, storing, and managing employee data through digital forms, database tables, and automated workflows. HR administrators can easily enter employee details, store them securely, and retrieve records whenever needed. The automation reduces manual effort, improves dat…
